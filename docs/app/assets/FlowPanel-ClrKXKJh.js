@@ -1,1 +1,0 @@
-import{d as a,c as s,a as o,F as n,g as r,ej as t,bo as c,v as l,E as d}from"./index-CyZPbLJq.js";const _={class:"panel"},p=a({__name:"FlowPanel",setup(u){return(e,i)=>(l(),s("div",_,[o(n,{ready:r(t)},null,8,["ready"]),c(e.$slots,"default",{},void 0,!0)]))}}),m=d(p,[["__scopeId","data-v-3126ab63"]]);export{m as F};
