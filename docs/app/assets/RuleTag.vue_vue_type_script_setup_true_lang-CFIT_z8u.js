@@ -1,0 +1,1 @@
+import{d as t,c as s,a4 as n,t as c,v as o}from"./index-Unr4P0GG.js";const l=t({__name:"RuleTag",props:{type:{}},setup(e){const a={law:"Wet",advice:"Advies",fact:"Feit"};return(p,r)=>(o(),s("span",{class:n(["tag",e.type])},c(a[e.type]),3))}});export{l as _};
