@@ -1,0 +1,1 @@
+import{d as e,c as t,ar as a,o as s,i as r}from"./index-SkYplGfT.js";const n=e({__name:"GameFoot",setup(c){return(o,_)=>(s(),t("footer",null,[a(o.$slots,"default",{},void 0)]))}}),d=r(n,[["__scopeId","data-v-6a1c2ffd"]]);export{d as G};

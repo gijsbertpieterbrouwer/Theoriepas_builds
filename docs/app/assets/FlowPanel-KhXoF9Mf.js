@@ -1,1 +1,0 @@
-import{d as a,c as s,e as o,y as n,g as r,ci as t,av as c,o as l,_ as d}from"./index-BODsApyN.js";const _={class:"panel"},p=a({__name:"FlowPanel",setup(i){return(e,u)=>(l(),s("div",_,[o(n,{ready:r(t)},null,8,["ready"]),c(e.$slots,"default",{},void 0,!0)]))}}),m=d(p,[["__scopeId","data-v-3126ab63"]]);export{m as F};
