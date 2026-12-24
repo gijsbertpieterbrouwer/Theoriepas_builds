@@ -1,1 +1,0 @@
-import{d as o,c as t,aJ as a,v as s,E as r}from"./index-CL9HrVEy.js";const n=o({__name:"GameFoot",setup(c){return(e,_)=>(s(),t("footer",null,[a(e.$slots,"default",{},void 0,!0)]))}}),d=r(n,[["__scopeId","data-v-6a1c2ffd"]]);export{d as G};
