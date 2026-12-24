@@ -1,0 +1,1 @@
+import{d as a,c as n,I as r,L as o,v as e,h as c,bO as i,E as _}from"./index-DD09aD_e.js";const d={class:"learn"},l=a({__name:"SignList",props:{signs:{}},setup(t){return(g,p)=>(e(),n("div",d,[(e(!0),n(r,null,o(t.signs,s=>(e(),c(i,{key:s.id,sign:s,note:""},null,8,["sign"]))),128))]))}}),u=_(l,[["__scopeId","data-v-d3e75d77"]]);export{u as S};
