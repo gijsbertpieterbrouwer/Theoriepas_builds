@@ -1,0 +1,1 @@
+import{d as o,c as t,bc as a,v as s,E as r}from"./index-BLgORXeO.js";const c=o({__name:"GameFoot",setup(n){return(e,_)=>(s(),t("footer",null,[a(e.$slots,"default",{},void 0,!0)]))}}),d=r(c,[["__scopeId","data-v-6a1c2ffd"]]);export{d as G};
