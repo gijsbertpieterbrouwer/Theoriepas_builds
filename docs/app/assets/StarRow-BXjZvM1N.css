@@ -1,0 +1,1 @@
+.stars[data-v-65f9f023]{display:inline-flex;gap:2px;color:#ffffff47}.on[data-v-65f9f023]{color:var(--star);fill:var(--star)}.big[data-v-65f9f023]{gap:10px}.big .on[data-v-65f9f023]{animation:pop-65f9f023 .6s var(--ease) backwards;animation-delay:calc(var(--n) * .26s)}@keyframes pop-65f9f023{0%{opacity:0;transform:scale(2.6) rotate(-40deg)}}

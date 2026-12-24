@@ -1,0 +1,1 @@
+import{d as a,c as s,s as n,t as c,o}from"./index-BODsApyN.js";const l=a({__name:"RuleTag",props:{type:{}},setup(e){const t={law:"Wet",advice:"Advies",fact:"Feit"};return(p,r)=>(o(),s("span",{class:n(["tag",e.type])},c(t[e.type]),3))}});export{l as _};
