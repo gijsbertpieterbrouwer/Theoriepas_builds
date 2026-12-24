@@ -1,0 +1,1 @@
+import{d as o,c as t,bt as a,v as s,E as n}from"./index-RaKnmWpv.js";const r=o({__name:"GameFoot",setup(c){return(e,_)=>(s(),t("footer",null,[a(e.$slots,"default",{},void 0)]))}}),d=n(r,[["__scopeId","data-v-6a1c2ffd"]]);export{d as G};

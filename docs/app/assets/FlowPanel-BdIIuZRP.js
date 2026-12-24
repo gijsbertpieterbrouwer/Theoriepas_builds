@@ -1,1 +1,0 @@
-import{d as a,c as s,a as o,F as n,g as r,el as t,bq as l,v as c,E as d}from"./index-DxmtJPc-.js";const _={class:"panel"},p=a({__name:"FlowPanel",setup(u){return(e,i)=>(c(),s("div",_,[o(n,{ready:r(t)},null,8,["ready"]),l(e.$slots,"default",{},void 0,!0)]))}}),m=d(p,[["__scopeId","data-v-3126ab63"]]);export{m as F};
