@@ -1,1 +1,0 @@
-import{d as o,c as t,bt as a,v as s,E as n}from"./index-CwVTAL75.js";const r=o({__name:"GameFoot",setup(c){return(e,_)=>(s(),t("footer",null,[a(e.$slots,"default",{},void 0)]))}}),l=n(r,[["__scopeId","data-v-abbe2c15"]]);export{l as G};
