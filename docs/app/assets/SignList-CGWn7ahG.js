@@ -1,1 +1,0 @@
-import{d as a,c as n,H as r,K as o,v as e,h as c,bK as i,D as _}from"./index-LMsk6Hs7.js";const d={class:"learn"},l=a({__name:"SignList",props:{signs:{}},setup(t){return(g,p)=>(e(),n("div",d,[(e(!0),n(r,null,o(t.signs,s=>(e(),c(i,{key:s.id,sign:s,note:""},null,8,["sign"]))),128))]))}}),u=_(l,[["__scopeId","data-v-d3e75d77"]]);export{u as S};
